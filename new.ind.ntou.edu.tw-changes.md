@@ -19,3 +19,5 @@
 1. 安裝 Z Shell 並[設定為使用者預設殼程式](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/87fb68a1f9867ed5c395416906183d6a55d243cc)
 1. 安裝 htop
 1. 安裝 man-db, manpages-zh
+1. 安裝 MySQL 資料庫服務跟 PHP 跟 PHPmyAdmin
+    * 修正 [Ubuntu 14.04 中 phpmyadmin 抱怨「缺少 mcrypt 擴充套件。請檢查 PHP 設定。」的問題](https://bugs.launchpad.net/ubuntu/+source/phpmyadmin/+bug/1443384)
