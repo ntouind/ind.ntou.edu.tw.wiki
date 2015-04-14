@@ -27,5 +27,6 @@
     * [安裝 Webmin](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/eb9bcc5c726372639c0bac8d5a36e39cd87c1d34)
     * [Webmin - 預設不追蹤所有 /etc/webmin 底下的檔案，避免追蹤到無價值資料](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/88116ccb9a9296043a51c53783f538ef58237e9d)
     * [Webmin - 開機預設啟動服務，減少入侵風險](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/2dd7ae38b70fc858a105687d9bbac9213720e1ac)
+1. 安裝 Byobu 終端機內視窗管理軟體
 
 
