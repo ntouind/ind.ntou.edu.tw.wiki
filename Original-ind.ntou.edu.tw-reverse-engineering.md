@@ -1,5 +1,5 @@
 # Original ind.ntou.edu.tw reverse-engineering
-## 磁碟分割
+## 磁碟分割設定
 * /dev/da0s1a -> /
 * /dev/da1s1e -> /home
 * /dev/da2s1e -> /mail
@@ -8,7 +8,44 @@
 * procfs -> /proc
 
 ## 磁碟空間用量
-`df`
+`````
+% df -h
+Filesystem    Size   Used  Avail Capacity  Mounted on
+/dev/da0s1a   5.9G   875M   4.6G    16%    /
+/dev/da1s1e    33G    30G  1021M    97%    /home
+/dev/da2s1e    33G   5.0G    26G    16%    /mail
+/dev/da0s1e    17G   3.7G    12G    24%    /usr
+/dev/da0s1f   9.8G   8.6G   376M    96%    /var
+procfs        4.0K   4.0K     0B   100%    /proc
+`````
 
+## Apache Web 伺服器
+### 安裝路徑前綴
+`/usr/local`
 
+### 設定檔所在目錄
+`〈安裝路徑前綴〉/etc‵
 
+### 首頁網頁所在路徑
+根據 `〈安裝路徑前綴〉/etc/apache/httpd.conf` Apache Web 伺服器設定檔
+
+`````
+#
+# DocumentRoot: The directory out of which you will serve your
+# documents. By default, all requests are taken from this directory, but
+# symbolic links and aliases may be used to point to other locations.
+#
+#DocumentRoot "/usr/local/www/data"
+DocumentRoot "/home/server/www"
+`````
+位於 `/home/server/www`
+
+### 註冊程式所在路徑
+似乎位於 `/root/www/cgi-bin` 但是不知道相關設定的位置（還是不需要？）
+
+## 系統管理相關
+### 切換為 root 身份妥善命令
+sudo -s -H
+
+## 疑問<br />Questions
+### rsync daemon 的用途為何？
