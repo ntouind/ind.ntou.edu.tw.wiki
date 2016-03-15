@@ -20,6 +20,9 @@ procfs        4.0K   4.0K     0B   100%    /proc
 `````
 
 ## Apache Web 伺服器
+### 版本
+1.3
+
 ### 安裝路徑前綴
 `/usr/local`
 
@@ -43,6 +46,7 @@ DocumentRoot "/home/server/www"
 ### 註冊程式所在路徑
 似乎位於 `/root/www/cgi-bin` 但是不知道相關設定的位置（還是不需要？）
 
+### 
 ## 系統管理相關
 ### 切換為 root 身份妥善命令
 sudo -s -H
