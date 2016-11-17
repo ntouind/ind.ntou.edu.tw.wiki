@@ -1,3 +1,4 @@
+```
 Check /etc/shells
 Check /etc/master.passwd
 User pohung: uid 21525 exists twice: zzz3691
@@ -45,3 +46,4 @@ User e85850525: uid 22481 exists twice: g199632711
 User kzion90302: uid 22483 exists twice: huang
 User liang1108: uid 22496 exists twice: zx30341056
 Check /etc/group
+```
