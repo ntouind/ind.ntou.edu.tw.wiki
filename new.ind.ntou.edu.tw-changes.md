@@ -1,9 +1,10 @@
-* 安裝 Ubuntu 16.04 伺服器版，安裝 SSH 伺服器
+1. 安裝 Ubuntu 16.04 伺服器版，安裝 SSH 伺服器
     * Netboot 安裝方式：(tasksel) Basic Ubuntu Server, SSH Server
 1. 安裝 Git 版本控制系統
     * [修正中文字元無法正常在 git 畫面中顯示的問題](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/2ddb35cfa7c52d0eb6aae5302a5323af717648e8)
 1. 安裝 etckeeper，管理設定檔版本
     * [etckeeper - 忽略使用者帳號資料庫備份檔](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/07d1c66aae4171e49acea281ecb1e29db291176e)
+    * [etckeeper - 忽略 SSH 服務的 private key](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/blob/build_20161205/.gitignore)
 1. 安裝 Fail2ban，保護 SSH 服務免於密碼窮舉攻擊
 1. [修正以 sudo 執行的命令預設會保留呼叫者的 HOME 環境變數的問題(Launchpad Bug #1373495)](https://gitcafe.com/ezgo/ezgo12/tickets/45)
 1. 安裝 Apache Web 伺服器
