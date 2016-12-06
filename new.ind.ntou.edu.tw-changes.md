@@ -12,7 +12,7 @@
     1. Apache - 將 Ubuntu 提供的預設首頁(/var/www/html/index.html)改名為 index.ubuntu_original.html
     1. Apache - 設定 ServerName
         * 編輯 /etc/apache2/sites-enabled/000-default.conf
-    1. Apache - 禁止在沒有索引頁面時列出目錄下的檔案
+    1. ~~Apache - 禁止在沒有索引頁面時列出目錄下的檔案~~（有必要禁止嗎？）
     1. [Apache - 禁止印出伺服器簽名](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/a4bd3fdb079f8beae1fea9d4eef0c3318e7abcf6)
     1. Apache - 設定 localized-error-pages
         * <https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/8e7f6e856b34545f78f4e8fe5c92b351b9e00d7f>
