@@ -5,22 +5,22 @@
 1. 安裝 etckeeper，管理設定檔版本
     * [etckeeper - 忽略使用者帳號資料庫備份檔](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/07d1c66aae4171e49acea281ecb1e29db291176e)
     * [etckeeper - 忽略 SSH 服務的 private key](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/blob/build_20161205/.gitignore)
+1. 安裝常用軟體 htop、manpages-zh、colortail
 1. 安裝 Fail2ban，保護 SSH 服務免於密碼窮舉攻擊
 1. [修正以 sudo 執行的命令預設會保留呼叫者的 HOME 環境變數的問題(Launchpad Bug #1373495)](https://gitcafe.com/ezgo/ezgo12/tickets/45)
-1. 安裝 Apache Web 伺服器
-1. Apache - 將 Ubuntu 提供的預設首頁(/var/www/html/index.html)改名為 index.ubuntu_original.html
-1. Apache - 設定 ServerName
-    * 編輯 /etc/apache2/sites-enabled/000-default.conf
-1. Apache - 禁止在沒有索引頁面時列出目錄下的檔案
-1. [Apache - 禁止印出伺服器簽名](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/a4bd3fdb079f8beae1fea9d4eef0c3318e7abcf6)
-1. Apache - 設定 localized-error-pages
-    * <https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/8e7f6e856b34545f78f4e8fe5c92b351b9e00d7f>
-    * [Apache - localized-error-pages.conf - 處理 Launchpad Bug #1443224](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/5c2e2003aaac46a48e9a36289a5ef4c502d9411f)
-1. Apache - 安裝 [ModSecurity](http://modsecurity.org/)
-1. 設定自製首頁
+1. 安裝與設定 Apache Web 伺服器
+    1. Apache - 將 Ubuntu 提供的預設首頁(/var/www/html/index.html)改名為 index.ubuntu_original.html
+    1. Apache - 設定 ServerName
+        * 編輯 /etc/apache2/sites-enabled/000-default.conf
+    1. Apache - 禁止在沒有索引頁面時列出目錄下的檔案
+    1. [Apache - 禁止印出伺服器簽名](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/a4bd3fdb079f8beae1fea9d4eef0c3318e7abcf6)
+    1. Apache - 設定 localized-error-pages
+        * <https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/8e7f6e856b34545f78f4e8fe5c92b351b9e00d7f>
+        * [Apache - localized-error-pages.conf - 處理 Launchpad Bug #1443224](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/5c2e2003aaac46a48e9a36289a5ef4c502d9411f)
+    1. Apache - 安裝 [ModSecurity](http://modsecurity.org/)
+        1. 啟用 CRS
+    1. 設定自製首頁
 1. 安裝 Z Shell 並[設定為使用者預設殼程式](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/87fb68a1f9867ed5c395416906183d6a55d243cc)
-1. 安裝 htop
-1. 安裝 man-db, manpages-zh
 1. 安裝 MySQL 資料庫服務跟 PHP 跟 PHPmyAdmin
     * 修正 [Ubuntu 14.04 中 phpmyadmin 抱怨「缺少 mcrypt 擴充套件。請檢查 PHP 設定。」的問題](https://bugs.launchpad.net/ubuntu/+source/phpmyadmin/+bug/1443384)
 1. [設定自動安裝資訊安全修正更新](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/ef5519a3c5afbca7bbc8c80cafb3538735be8909)
