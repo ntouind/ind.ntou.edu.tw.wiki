@@ -17,13 +17,14 @@
     1. Apache - 設定 ServerName
         * 編輯 /etc/apache2/sites-enabled/000-default.conf
     1. ~~Apache - 禁止在沒有索引頁面時列出目錄下的檔案~~（有必要禁止嗎？）
-    1. [Apache - 禁止印出伺服器簽名](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/a4bd3fdb079f8beae1fea9d4eef0c3318e7abcf6)
     1. Apache - 設定 localized-error-pages
         * <https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/8e7f6e856b34545f78f4e8fe5c92b351b9e00d7f>
         * [Apache - localized-error-pages.conf - 處理 Launchpad Bug #1443224](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/5c2e2003aaac46a48e9a36289a5ef4c502d9411f)
     1. Apache - 安裝 [ModSecurity](http://modsecurity.org/)
         1. [啟用 CRS](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/55ccf3a77b00acedc922ae46825fc0b1b3ab82e1)
-    1. 設定自製首頁
+        1. [Apache - Security by Obscurity - 使用自定義 ServerSignature，增加駭客妹妹的攻擊難度 · ntouind/ind.ntou.edu.tw-etckeeper@8de440b](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/8de440bd9280edf29e793a6c99abd151ed697d17)
+
+```
 1. 安裝 Z Shell 並[設定為使用者預設殼程式](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/87fb68a1f9867ed5c395416906183d6a55d243cc)
 1. 安裝 MySQL 資料庫服務跟 PHP 跟 PHPmyAdmin
     * 修正 [Ubuntu 14.04 中 phpmyadmin 抱怨「缺少 mcrypt 擴充套件。請檢查 PHP 設定。」的問題](https://bugs.launchpad.net/ubuntu/+source/phpmyadmin/+bug/1443384)
@@ -34,5 +35,4 @@
     * [Webmin - 開機不啟動服務，減少被入侵風險](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/2dd7ae38b70fc858a105687d9bbac9213720e1ac)
         * [Webmin - 開機預設啟動服務，減少入侵風險（修正過去無效修正） · ntouind/ind.ntou.edu.tw-etckeeper@84b648b](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/84b648b42c096586eb28832e63688913c4656308)
     * [Usermin - 開機不啟動服務，減少被入侵風險](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/2dd6a1a8a6c39599f9747f8bc8d52176c5074f10)
-    
-
+```
