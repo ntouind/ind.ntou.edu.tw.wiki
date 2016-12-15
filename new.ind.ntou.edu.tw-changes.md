@@ -23,6 +23,7 @@
     1. Apache - 安裝 [ModSecurity](http://modsecurity.org/)
         1. [啟用 CRS](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/55ccf3a77b00acedc922ae46825fc0b1b3ab82e1)
         1. [Apache - Security by Obscurity - 使用自定義 ServerSignature，增加駭客妹妹的攻擊難度 · ntouind/ind.ntou.edu.tw-etckeeper@8de440b](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/8de440bd9280edf29e793a6c99abd151ed697d17)
+1. 啟用 POSIX ACL（GitHub WebHook 會用到，設定預設目錄權限）
 
 ```
 1. 安裝 Z Shell 並[設定為使用者預設殼程式](https://github.com/ntouind/ind.ntou.edu.tw-etckeeper/commit/87fb68a1f9867ed5c395416906183d6a55d243cc)
